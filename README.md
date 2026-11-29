@@ -10,13 +10,13 @@
 SWaP）、工程模式、ZDC 参数化、Flash / DataFlash 检查，以及通过 VAS 6154、J2534、
 gs_usb / slcan、SocketCAN 或 PCAN 的 CAN 读写。
 
-当前版本 **2.2.3**。界面语言：**简体中文（默认）**、**俄语**、**英语**。GUI 与 CLI 默认中文，
+当前版本 **2.2.4**。界面语言：**简体中文（默认）**、**俄语**、**英语**。GUI 与 CLI 默认中文，
 可用 `--lang ru` / `--lang en` 或 `CONTI_CP_LANG` 切换。发布仓库：
 <https://github.com/sxzadz/VAG-MQB-TOOL>。
 
 ### 版本记录
 
-当前发布版本 **2.2.3**（tag `v2.2.3`）。更新检查默认开启，帮助菜单提供“检查更新”入口；
+当前发布版本 **2.2.4**（tag `v2.2.4`）。更新检查默认开启，帮助菜单提供“检查更新”入口；
 打包版启动时会静默查询最新发布，源码直接运行只在手动点击时联网。
 
 ### 使用与分发
@@ -34,14 +34,14 @@ gs_usb / slcan、SocketCAN 或 PCAN 的 CAN 读写。
 компонентов (CP / IKA / FSC / SWaP), инженерный режим, параметризация ZDC, проверка Flash /
 DataFlash, а также чтение и запись CAN через VAS 6154, J2534, gs_usb / slcan, SocketCAN или PCAN.
 
-Текущая версия — **2.2.3**. Языки интерфейса: **китайский (упрощённый, по умолчанию)**,
+Текущая версия — **2.2.4**. Языки интерфейса: **китайский (упрощённый, по умолчанию)**,
 **русский**, **английский**. GUI и CLI по умолчанию используют китайский; переключение —
 `--lang ru` / `--lang en` или `CONTI_CP_LANG`. Репозиторий выпусков:
 <https://github.com/sxzadz/VAG-MQB-TOOL>.
 
 ### История версий
 
-Текущий выпуск — **2.2.3** (тег `v2.2.3`). Проверка обновлений включена по умолчанию, пункт
+Текущий выпуск — **2.2.4** (тег `v2.2.4`). Проверка обновлений включена по умолчанию, пункт
 «Проверить обновления» есть в меню «Справка»; собранная версия проверяет последний выпуск при
 запуске без запросов к пользователю, запуск из исходников обращается к сети только по нажатию
 пункта меню.
@@ -62,13 +62,13 @@ Desktop GUI and command-line tool for the VAG MQB J533 gateway: component protec
 (CP / IKA / FSC / SWaP), engineering mode, ZDC parameterisation, Flash / DataFlash checks, and
 CAN read/write over VAS 6154, J2534, gs_usb / slcan, SocketCAN or PCAN.
 
-Current version **2.2.3**. UI languages: **Simplified Chinese (default)**, **Russian**,
+Current version **2.2.4**. UI languages: **Simplified Chinese (default)**, **Russian**,
 **English**. The GUI and CLI default to Chinese; switch with `--lang ru` / `--lang en` or
 `CONTI_CP_LANG`. Release repository: <https://github.com/sxzadz/VAG-MQB-TOOL>.
 
 ### Version history
 
-The current release is **2.2.3** (tag `v2.2.3`). Update checks are on by default, with a "Check
+The current release is **2.2.4** (tag `v2.2.4`). Update checks are on by default, with a "Check
 for updates" item in the Help menu; the packaged build checks the latest release silently at
 startup, while a source run only touches the network when that menu item is clicked.
 
